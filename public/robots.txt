@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Disallow internal or irrelevant paths
+Disallow: /admin
+Disallow: /login
+Disallow: /cart
+Disallow: /api
+
+Sitemap: https://estudiojuridicomazzeo.com.ar/sitemap.xml
+
+

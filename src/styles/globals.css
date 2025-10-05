@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling for anchor links */
+html { scroll-behavior: smooth; }
+
+/* Subtle fade-in on section visibility (used with IntersectionObserver) */
+.reveal { @apply opacity-0 translate-y-4; }
+.reveal.visible { @apply opacity-100 translate-y-0 transition-[opacity,transform] duration-700 ease-out; }
+.reveal.delay-1.visible { transition-delay: 120ms; }
+.reveal.delay-2.visible { transition-delay: 240ms; }
+.reveal.delay-3.visible { transition-delay: 360ms; }
+
+/* Hover effects - subtle elevation */
+.card-elevate { @apply transition-transform duration-300 ease-out; }
+.card-elevate:hover { @apply -translate-y-0.5; }
+
+/* Page load animation */
+.load-reveal { @apply opacity-0 translate-y-2; }
+.load-reveal.ready { @apply opacity-100 translate-y-0 transition-[opacity,transform] duration-700 ease-out; }
+
+/* Motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal.visible,
+  .load-reveal,
+  .load-reveal.ready,
+  .card-elevate,
+  .card-elevate:hover {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Global brand tokens */
+:root {
+  --brand-primary: theme(colors.brand.primary);
+  --brand-secondary: theme(colors.brand.secondary);
+  --brand-light: theme(colors.brand.light);
+  --brand-gray-light: theme(colors.brand.grayLight);
+}
+
+
