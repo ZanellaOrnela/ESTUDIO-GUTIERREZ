@@ -2,7 +2,7 @@ import { PhoneCall } from 'lucide-react'
 
 export default function Hero() {
   return (
-    <section id="inicio" className="relative pt-32 md:pt-40 pb-20 md:pb-28 min-h-[70vh] md:min-h-[80vh]">
+    <section id="inicio" className="relative pt-40 md:pt-48 pb-20 md:pb-28 min-h-[70vh] md:min-h-[80vh]">
       <div
         className="absolute inset-0 -z-10 bg-center bg-cover bg-no-repeat grayscale"
         style={{ backgroundImage: "url('/fachada-neoclasica-del-palacio-de-justicia-iluminada-por-la-noche-generada-por-ia.jpg')" }}

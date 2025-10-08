@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-3 gap-8">
           <div>
             <p className="text-lg font-semibold text-[color:var(--brand-primary)]">Estudio Jurídico Mazzeo</p>
-            <p className="mt-2 text-slate-600">Soluciones legales en laboral, civil y comercial. CABA y Buenos Aires.</p>
+            <p className="mt-2 text-slate-600">Soluciones legales en Derecho laboral, civil y comercial. CABA y Buenos Aires.</p>
           </div>
           <div className="grid grid-cols-1 gap-6 md:justify-items-center">
             <nav className="flex flex-col gap-2">
@@ -45,7 +45,7 @@ export default function Footer() {
         </div>
         <div className="mt-8 pt-6 border-t border-[color:var(--brand-gray-light)] flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <p className="text-[color:var(--brand-primary)]/90">© {new Date().getFullYear()} Estudio Jurídico Mazzeo. Todos los derechos reservados.</p>
-          <p className="text-slate-500">Atención: Lunes a Viernes — Buenos Aires / CABA</p>
+          <p className="text-slate-500">Atención Lunes a viernes - Buenos Aires/CABA</p>
         </div>
       </div>
     </footer>

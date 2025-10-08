@@ -16,7 +16,7 @@ export default function PorQueElegirnos() {
       <Watermark />
       <div className="container">
         <h2 className="text-2xl md:text-3xl font-semibold text-[color:var(--brand-primary)] tracking-tight">Por qué elegirnos</h2>
-        <p className="mt-2 text-slate-600">Experiencia, transparencia y acompañamiento cercano en cada etapa.</p>
+        <p className="mt-2 text-slate-600">Tenemos la estrategia legal para transformar su problema en solución y su preocupación en tranquilidad.</p>
         <ul className="mt-8 grid md:grid-cols-2 gap-4">
           {bullets.map((b, i) => (
             <li key={i} className={`reveal delay-${(i%3)+1} visible flex items-start gap-3 rounded-xl bg-white p-4 border border-[color:var(--brand-gray-light)] shadow-lg card-elevate`}>

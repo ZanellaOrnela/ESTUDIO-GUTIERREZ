@@ -33,7 +33,7 @@ export default function Contacto() {
             <ul className="space-y-3 text-slate-700">
               <li className="flex items-center gap-2"><Phone className="h-5 w-5 text-[color:var(--brand-primary)]" /> WhatsApp/Cel: +54 9 11 4493-8686</li>
               <li className="flex items-center gap-2"><Mail className="h-5 w-5 text-[color:var(--brand-primary)]" /> Email: estudiojuridicomazzeo@yahoo.com.ar</li>
-              <li className="text-slate-700"> Atención: Lunes a Viernes  — Buenos Aires / CABA</li>
+              <li className="text-slate-700"> Atención: de Lunes a Viernes de 09,00hs. a 19,00hs. - Buenos Aires / CABA</li>
             </ul>
 
             <p className="mt-6 text-slate-600 text-sm leading-relaxed">
@@ -83,6 +83,10 @@ export default function Contacto() {
             <button type="submit" className="mt-6 inline-flex items-center justify-center rounded-xl bg-[color:var(--brand-primary)] text-white px-6 py-3 hover:bg-[color:var(--brand-secondary)] shadow-lg transition w-full md:w-auto">
               Enviar consulta
             </button>
+            <div className="mt-4 text-center">
+              <p className="text-sm font-semibold text-[color:var(--brand-primary)]">Estudio Jurídico Mazzeo</p>
+              <p className="text-xs text-slate-600">Soluciones legales en Derecho laboral, civil y comercial. CABA y Buenos Aires.</p>
+            </div>
           </form>
         </div>
       </div>

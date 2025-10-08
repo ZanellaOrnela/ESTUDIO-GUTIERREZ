@@ -2,7 +2,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { useEffect, useState } from 'react'
-import { Menu, X } from 'lucide-react'
+import { Menu, X, ChevronDown } from 'lucide-react'
 
 const nav = [
   { href: '#inicio', label: 'Inicio' },
@@ -17,6 +17,7 @@ const nav = [
 export default function Header() {
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
+  const [dropdownOpen, setDropdownOpen] = useState(false)
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8)
@@ -28,47 +29,53 @@ export default function Header() {
   return (
     <header className={`fixed top-0 inset-x-0 z-50 transition ${scrolled ? 'bg-brand.white/85 shadow-md backdrop-blur' : 'bg-transparent'}`}>
       <div className="container flex items-center justify-between py-3">
+        {/* Menú desplegable */}
+        <div className="relative">
+          <button 
+            className="flex items-center gap-2 text-white/90 hover:text-white transition-colors"
+            onClick={() => setDropdownOpen(!dropdownOpen)}
+          >
+            <span className="text-sm">Menú</span>
+            <ChevronDown className={`h-4 w-4 transition-transform ${dropdownOpen ? 'rotate-180' : ''}`} />
+          </button>
+          
+          {/* Dropdown menu */}
+          {dropdownOpen && (
+            <div className="absolute top-full left-0 mt-2 w-64 bg-white/95 backdrop-blur rounded-lg shadow-lg border border-white/20 z-50">
+              <div className="py-2">
+                {nav.map((item) => (
+                  <a
+                    key={item.href}
+                    href={item.href}
+                    className="block px-4 py-2 text-slate-700 hover:bg-[color:var(--brand-primary)]/10 hover:text-[color:var(--brand-primary)] transition-colors"
+                    onClick={() => setDropdownOpen(false)}
+                  >
+                    {item.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+        
+        {/* Logo y nombre centrados */}
         <Link href="#inicio" className="flex items-center gap-3">
           <Image
             src="/ChatGPT Image Oct 5, 2025, 03_05_30 PM.png"
             alt="Logo Estudio Jurídico Mazzeo"
-            width={36}
-            height={36}
+            width={120}
+            height={120}
             priority
-            className="h-9 w-9 rounded-full object-contain"
+            className="h-30 w-30 rounded-full object-contain"
           />
-          <span className={`font-semibold tracking-tight text-white`}>Estudio Jurídico Mazzeo</span>
+          <span className={`font-semibold tracking-tight text-white text-sm md:text-base`}>Estudio Jurídico Mazzeo</span>
         </Link>
-        <nav className="hidden md:flex gap-6 text-sm">
-          {nav.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              className={`text-white/90 hover:text-white transition-colors`}
-            >
-              {item.label}
-            </a>
-          ))}
-        </nav>
+        
+        {/* Botón de contacto */}
         <div className="flex items-center gap-2">
-          <a href="#contacto" className="ml-2 hidden md:inline-flex items-center rounded-xl bg-[color:var(--brand-primary)] text-white px-3 py-1.5 text-sm hover:bg-[color:var(--brand-secondary)] shadow-lg transition">Contacto</a>
-          <button aria-label="Abrir menú" className={`md:hidden inline-flex h-10 w-10 items-center justify-center rounded-md text-white hover:bg-white/10`} onClick={() => setOpen((v) => !v)}>
-            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </button>
+          <a href="#contacto" className="inline-flex items-center rounded-xl bg-[color:var(--brand-primary)] text-white px-4 py-2 text-sm hover:bg-[color:var(--brand-secondary)] shadow-lg transition">Contacto</a>
         </div>
       </div>
-      {open && (
-        <div className="md:hidden border-t border-[color:var(--brand-gray-light)] bg-brand.white/95 backdrop-blur">
-          <div className="container py-3 flex flex-col gap-2">
-            {nav.map((item) => (
-              <a key={item.href} href={item.href} className="py-2 text-slate-700 hover:text-[color:var(--brand-primary)]" onClick={() => setOpen(false)}>
-                {item.label}
-              </a>
-            ))}
-            <a href="#contacto" className="mt-2 inline-flex items-center justify-center rounded-xl bg-[color:var(--brand-primary)] text-white px-3 py-2 text-sm hover:bg-[color:var(--brand-secondary)] shadow-lg transition" onClick={() => setOpen(false)}>Contacto</a>
-          </div>
-        </div>
-      )}
     </header>
   )
 }
