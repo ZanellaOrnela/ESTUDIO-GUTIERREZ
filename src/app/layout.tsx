@@ -7,40 +7,40 @@ const cinzel = Cinzel({ subsets: ['latin'], weight: ['400', '700'], display: 'sw
 const lato = Lato({ subsets: ['latin'], weight: ['300', '400'], display: 'swap' })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://estudiojuridicomazzeo.com.ar'),
+  metadataBase: new URL('https://estudiojuridicogutierrez.com.ar'),
   title: {
-    default: 'Estudio Jurídico Mazzeo | Laboral, Civil y Comercial',
-    template: '%s | Estudio Jurídico Mazzeo',
+    default: 'Estudio Jurídico Gutiérrez Martínez & Asociados | Defensa Legal Profesional',
+    template: '%s | Estudio Jurídico Gutiérrez Martínez',
   },
-  description: 'Soluciones legales en CABA y Buenos Aires. Primera consulta gratis. Laboral, civil y comercial.',
+  description: 'Defensa legal comprometida y humana en Córdoba. Penal, Violencia Familiar, Sucesorio, Familia, Laboral y Amparos. Primera consulta gratis.',
   alternates: {
-    canonical: 'https://estudiojuridicomazzeo.com.ar',
+    canonical: 'https://estudiojuridicogutierrez.com.ar',
   },
   openGraph: {
     type: 'website',
-    url: 'https://estudiojuridicomazzeo.com.ar',
-    siteName: 'Estudio Jurídico Mazzeo',
-    title: 'Estudio Jurídico Mazzeo | Laboral, Civil y Comercial',
-    description: 'Soluciones legales en CABA y Buenos Aires. Primera consulta gratis. Laboral, civil y comercial.',
+    url: 'https://estudiojuridicogutierrez.com.ar',
+    siteName: 'Estudio Jurídico Gutiérrez Martínez & Asociados',
+    title: 'Estudio Jurídico Gutiérrez Martínez & Asociados | Defensa Legal Profesional',
+    description: 'Defensa legal comprometida y humana en Córdoba. Penal, Violencia Familiar, Sucesorio, Familia, Laboral y Amparos. Primera consulta gratis.',
     images: [
       {
-        url: '/ChatGPT Image Oct 5, 2025, 03_05_30 PM.png',
+        url: '/1677937796228.jpeg',
         width: 512,
         height: 512,
-        alt: 'Estudio Jurídico Mazzeo',
+        alt: 'Dra. Luciana Gutiérrez - Abogada',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Estudio Jurídico Mazzeo | Laboral, Civil y Comercial',
-    description: 'Soluciones legales en CABA y Buenos Aires. Primera consulta gratis. Laboral, civil y comercial.',
-    images: ['/ChatGPT Image Oct 5, 2025, 03_05_30 PM.png'],
+    title: 'Estudio Jurídico Gutiérrez Martínez & Asociados | Defensa Legal Profesional',
+    description: 'Defensa legal comprometida y humana en Córdoba. Penal, Violencia Familiar, Sucesorio, Familia, Laboral y Amparos. Primera consulta gratis.',
+    images: ['/1677937796228.jpeg'],
   },
   icons: {
-    icon: '/ChatGPT Image Oct 5, 2025, 03_05_30 PM.png',
-    shortcut: '/ChatGPT Image Oct 5, 2025, 03_05_30 PM.png',
-    apple: '/ChatGPT Image Oct 5, 2025, 03_05_30 PM.png',
+    icon: '/favicon.ico',
+    shortcut: '/favicon.ico',
+    apple: '/1677937796228.jpeg',
   },
 }
 
@@ -56,24 +56,25 @@ export default function RootLayout({
               __html: JSON.stringify({
                 '@context': 'https://schema.org',
                 '@type': 'LegalService',
-                name: 'Estudio Jurídico Mazzeo',
-                description: 'Soluciones legales en CABA y Buenos Aires. Laboral, civil y comercial. Primera consulta gratis.',
-                url: 'https://estudiojuridicomazzeo.com.ar',
-                image: 'https://estudiojuridicomazzeo.com.ar/ChatGPT Image Oct 5, 2025, 03_05_30 PM.png',
-                logo: 'https://estudiojuridicomazzeo.com.ar/ChatGPT Image Oct 5, 2025, 03_05_30 PM.png',
-                telephone: '+54 9 11 4493-8686',
-                email: 'estudiojuridicomazzeo@yahoo.com.ar',
-                areaServed: ['CABA', 'Buenos Aires'],
+                name: 'Estudio Jurídico Gutiérrez Martínez & Asociados',
+                description: 'Defensa legal comprometida y humana en Córdoba. Penal, Violencia Familiar, Sucesorio, Familia, Laboral y Amparos. Primera consulta gratis.',
+                url: 'https://estudiojuridicogutierrez.com.ar',
+                image: 'https://estudiojuridicogutierrez.com.ar/1677937796228.jpeg',
+                logo: 'https://estudiojuridicogutierrez.com.ar/1677937796228.jpeg',
+                telephone: '+54 9 3518 56-3278',
+                email: 'ab.lucianamgutierrez@gmail.com',
+                areaServed: ['Córdoba', 'Argentina'],
                 address: {
                   '@type': 'PostalAddress',
-                  addressLocality: 'Ciudad Autónoma de Buenos Aires',
-                  addressRegion: 'Buenos Aires',
+                  streetAddress: 'Humberto Primo 630 Piso 8',
+                  addressLocality: 'Capitalinas',
+                  addressRegion: 'Córdoba',
                   addressCountry: 'AR',
                 },
                 geo: {
                   '@type': 'GeoCoordinates',
-                  latitude: -34.6037,
-                  longitude: -58.3816,
+                  latitude: -31.4201,
+                  longitude: -64.1881,
                 },
                 openingHoursSpecification: [
                   {
@@ -83,7 +84,7 @@ export default function RootLayout({
                     closes: '18:00',
                   },
                 ],
-                sameAs: [],
+                sameAs: ['https://linkedin.com/in/abogada-luciana-gutierrez-a44706219'],
                 hasOfferCatalog: {
                   '@type': 'OfferCatalog',
                   name: 'Servicios legales',
@@ -92,24 +93,48 @@ export default function RootLayout({
                       '@type': 'Offer',
                       itemOffered: {
                         '@type': 'Service',
+                        name: 'Derecho Penal',
+                        description: 'Defendemos sus derechos y su libertad con estrategias procesales rigurosas.',
+                      },
+                    },
+                    {
+                      '@type': 'Offer',
+                      itemOffered: {
+                        '@type': 'Service',
+                        name: 'Violencia Familiar',
+                        description: 'Actuamos con urgencia y sensibilidad. Gestionamos medidas de protección y exclusión del hogar.',
+                      },
+                    },
+                    {
+                      '@type': 'Offer',
+                      itemOffered: {
+                        '@type': 'Service',
+                        name: 'Derecho Sucesorio',
+                        description: 'Protegemos el patrimonio y la voluntad de sus seres queridos.',
+                      },
+                    },
+                    {
+                      '@type': 'Offer',
+                      itemOffered: {
+                        '@type': 'Service',
+                        name: 'Derecho de Familia',
+                        description: 'Divorcios, régimen de comunicación, cuotas alimentarias y responsabilidad parental.',
+                      },
+                    },
+                    {
+                      '@type': 'Offer',
+                      itemOffered: {
+                        '@type': 'Service',
                         name: 'Derecho Laboral',
-                        description: 'Conflictos individuales y colectivos, despidos, indemnizaciones y representación administrativa y judicial.',
+                        description: 'Defendemos los derechos del trabajador desde despidos injustificados hasta reclamos laborales.',
                       },
                     },
                     {
                       '@type': 'Offer',
                       itemOffered: {
                         '@type': 'Service',
-                        name: 'Derecho Civil',
-                        description: 'Contratos, sucesiones, daños y perjuicios, familia y estrategias preventivas.',
-                      },
-                    },
-                    {
-                      '@type': 'Offer',
-                      itemOffered: {
-                        '@type': 'Service',
-                        name: 'Derecho Comercial',
-                        description: 'Sociedades, contratos comerciales, cobranzas, recupero de créditos, concursos y quiebras.',
+                        name: 'Amparos',
+                        description: 'Herramienta eficaz contra actos arbitrarios que vulneren sus derechos constitucionales.',
                       },
                     },
                   ],
