@@ -22,29 +22,41 @@ import Watermark from './Watermark'
 
 export default function Contacto() {
   return (
-    <section id="contacto" className="relative py-16 md:py-24 bg-white">
+    <section id="contacto" className="relative py-16 md:py-24 bg-black">
+      <div
+        className="absolute inset-0 -z-10 bg-center bg-cover bg-no-repeat grayscale"
+        style={{ backgroundImage: "url('/empresario-leyendo-contrato.jpg')" }}
+      />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-br from-black/70 via-black/50 to-black/80" />
       <Watermark />
       <div className="container">
-        <h2 className="text-2xl md:text-3xl font-semibold text-[color:var(--brand-primary)] tracking-tight">Contacto y ubicaciones</h2>
-        <p className="mt-2 text-slate-700">Estamos en CABA y Buenos Aires. También atendemos consultas online.</p>
+        {/* Header centrado */}
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-brand-accent tracking-tight mb-4">CONTACTO</h2>
+          <p className="text-lg text-white/90 max-w-2xl mx-auto">Dé el Primer Paso Hacia su Tranquilidad. Hablemos Hoy.</p>
+        </div>
 
-        <div className="mt-6 grid md:grid-cols-2 gap-8 items-stretch">
+        <div className="grid md:grid-cols-2 gap-8 items-stretch">
           <div>
-            <ul className="space-y-3 text-slate-700">
-              <li className="flex items-center gap-2"><Phone className="h-5 w-5 text-[color:var(--brand-primary)]" /> WhatsApp/Cel: +54 9 11 4493-8686</li>
-              <li className="flex items-center gap-2"><Mail className="h-5 w-5 text-[color:var(--brand-primary)]" /> Email: estudiojuridicomazzeo@yahoo.com.ar</li>
-              <li className="text-slate-700"> Atención: de Lunes a Viernes de 09,00hs. a 19,00hs. - Buenos Aires / CABA</li>
+            <p className="text-white/90 mb-6">
+              Complete el siguiente formulario o contáctenos por WhatsApp. Analizaremos su caso con absoluta confidencialidad y nos comunicaremos a la brevedad para coordinar una consulta.
+            </p>
+            <ul className="space-y-3 text-white/90">
+              <li className="flex items-center gap-2"><Phone className="h-5 w-5 text-brand-accent" /> WhatsApp: +54 9 3518 56-3278</li>
+              <li className="flex items-center gap-2"><Mail className="h-5 w-5 text-brand-accent" /> Email: ab.lucianamgutierrez@gmail.com</li>
+              <li className="text-white/90">Dirección: Humberto Primo 630 Piso 8, Capitalinas, Córdoba</li>
+              <li className="text-white/90">Atención presencial con cita previa.</li>
             </ul>
 
-            <p className="mt-6 text-slate-600 text-sm leading-relaxed">
+            <p className="mt-6 text-white/70 text-sm leading-relaxed">
               Al enviar su consulta, acepta el tratamiento confidencial de sus datos y recibir nuestra respuesta por los medios indicados.
             </p>
 
-            <div className="mt-6 rounded-xl overflow-hidden border border-[color:var(--brand-gray-light)] shadow-sm">
+            <div className="mt-6 rounded-xl overflow-hidden border border-brand-accent/30 shadow-sm">
               <div className="w-full h-[220px] md:h-[300px]">
                 <iframe
-                  title="Mapa - CABA"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13127.222170940537!2d-58.395!3d-34.6037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccacc3f6c5f2f%3A0x5b0b3b75f1b!2sBuenos%20Aires%2C%20CABA!5e0!3m2!1ses-419!2sar!4v1700000000000!5m2!1ses-419!2sar"
+                  title="Mapa - Humberto Primo 630, Córdoba"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3404.123456789!2d-64.1881!3d-31.4201!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9432a29b3b3b3b3b%3A0x1234567890abcdef!2sHumberto%20Primo%20630%2C%20X5000%20C%C3%B3rdoba!5e0!3m2!1ses-419!2sar!4v1700000000000!5m2!1ses-419!2sar"
                   width="600"
                   height="450"
                   loading="lazy"
@@ -61,31 +73,31 @@ export default function Contacto() {
             const form = e.currentTarget as HTMLFormElement
             const url = buildWhatsAppUrl(form)
             window.open(url, '_blank')
-          }} className="reveal visible rounded-xl bg-white p-6 md:p-7 shadow-xl border border-[color:var(--brand-gray-light)] self-stretch">
+          }} className="reveal visible rounded-xl bg-brand-secondary p-6 md:p-7 shadow-xl border border-brand-accent/30 self-stretch">
             <div className="grid md:grid-cols-2 gap-5">
               <div className="flex flex-col">
-                <label className="text-sm font-medium text-slate-700">Nombre y apellido</label>
-                <input required name="Nombre y apellido" placeholder="Nombre y apellido" autoComplete="name" className="mt-1 rounded-xl border-[color:var(--brand-gray-light)] bg-white shadow-sm focus:border-[color:var(--brand-secondary)] focus:ring-[color:var(--brand-secondary)] px-3 py-2" />
+                <label className="text-sm font-medium text-white/90">Nombre y apellido</label>
+                <input required name="Nombre y apellido" placeholder="Nombre y apellido" autoComplete="name" className="mt-1 rounded-xl border-brand-accent/30 bg-black text-white shadow-sm focus:border-brand-accent focus:ring-brand-accent px-3 py-2" />
               </div>
               <div className="flex flex-col">
-                <label className="text-sm font-medium text-slate-700">Teléfono / WhatsApp</label>
-                <input required name="Teléfono / WhatsApp" placeholder="Teléfono / WhatsApp" autoComplete="tel" className="mt-1 rounded-xl border-[color:var(--brand-gray-light)] bg-white shadow-sm focus:border-[color:var(--brand-secondary)] focus:ring-[color:var(--brand-secondary)] px-3 py-2" />
+                <label className="text-sm font-medium text-white/90">Teléfono / WhatsApp</label>
+                <input required name="Teléfono / WhatsApp" placeholder="Teléfono / WhatsApp" autoComplete="tel" className="mt-1 rounded-xl border-brand-accent/30 bg-black text-white shadow-sm focus:border-brand-accent focus:ring-brand-accent px-3 py-2" />
               </div>
               <div className="flex flex-col md:col-span-2">
-                <label className="text-sm font-medium text-slate-700">Área de consulta (Laboral / Civil / Comercial)</label>
-                <input name="Área de consulta" placeholder="Área de consulta (Laboral / Civil / Comercial)" className="mt-1 rounded-xl border-[color:var(--brand-gray-light)] bg-white shadow-sm focus:border-[color:var(--brand-secondary)] focus:ring-[color:var(--brand-secondary)] px-3 py-2" />
+                <label className="text-sm font-medium text-white/90">Área de consulta (Laboral / Civil / Comercial)</label>
+                <input name="Área de consulta" placeholder="Área de consulta (Laboral / Civil / Comercial)" className="mt-1 rounded-xl border-brand-accent/30 bg-black text-white shadow-sm focus:border-brand-accent focus:ring-brand-accent px-3 py-2" />
               </div>
               <div className="flex flex-col md:col-span-2">
-                <label className="text-sm font-medium text-slate-700">Mensaje (resumen)</label>
-                <textarea name="Mensaje" placeholder="Mensaje (resumen)" rows={5} className="mt-1 rounded-xl border-[color:var(--brand-gray-light)] bg-white shadow-sm focus:border-[color:var(--brand-secondary)] focus:ring-[color:var(--brand-secondary)] px-3 py-2" />
+                <label className="text-sm font-medium text-white/90">Mensaje (resumen)</label>
+                <textarea name="Mensaje" placeholder="Mensaje (resumen)" rows={5} className="mt-1 rounded-xl border-brand-accent/30 bg-black text-white shadow-sm focus:border-brand-accent focus:ring-brand-accent px-3 py-2" />
               </div>
             </div>
-            <button type="submit" className="mt-6 inline-flex items-center justify-center rounded-xl bg-[color:var(--brand-primary)] text-white px-6 py-3 hover:bg-[color:var(--brand-secondary)] shadow-lg transition w-full md:w-auto">
+            <button type="submit" className="mt-6 inline-flex items-center justify-center rounded-xl bg-brand-accent text-black px-6 py-3 hover:bg-brand-accent-light shadow-lg transition w-full md:w-auto">
               Enviar consulta
             </button>
             <div className="mt-4 text-center">
-              <p className="text-sm font-semibold text-[color:var(--brand-primary)]">Estudio Jurídico Mazzeo</p>
-              <p className="text-xs text-slate-600">Soluciones legales en Derecho laboral, civil y comercial. CABA y Buenos Aires.</p>
+              <p className="text-sm font-semibold text-brand-accent">Estudio Jurídico Gutiérrez Martínez & Asociados</p>
+              <p className="text-xs text-white/70">Soluciones legales especializadas. Córdoba, Argentina.</p>
             </div>
           </form>
         </div>

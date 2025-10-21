@@ -1,6 +1,5 @@
 "use client"
 import Link from 'next/link'
-import Image from 'next/image'
 import { useEffect, useState } from 'react'
 import { Menu, X, ChevronDown } from 'lucide-react'
 
@@ -15,39 +14,31 @@ const nav = [
 ]
 
 export default function Header() {
-  const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
   const [dropdownOpen, setDropdownOpen] = useState(false)
 
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8)
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [])
-
   return (
-    <header className={`fixed top-0 inset-x-0 z-50 transition ${scrolled ? 'bg-brand.white/85 shadow-md backdrop-blur' : 'bg-transparent'}`}>
+    <header className="fixed top-0 inset-x-0 z-50 bg-transparent">
       <div className="container flex items-center justify-between py-3">
-        {/* Menú desplegable */}
+        {/* Menú desplegable - Mejorado para móviles */}
         <div className="relative">
           <button 
             className="flex items-center gap-2 text-white/90 hover:text-white transition-colors"
             onClick={() => setDropdownOpen(!dropdownOpen)}
           >
-            <span className="text-sm">Menú</span>
+            <span className="text-sm font-medium">Menú</span>
             <ChevronDown className={`h-4 w-4 transition-transform ${dropdownOpen ? 'rotate-180' : ''}`} />
           </button>
           
-          {/* Dropdown menu */}
+          {/* Dropdown menu - Mejorado responsive */}
           {dropdownOpen && (
-            <div className="absolute top-full left-0 mt-2 w-64 bg-white/95 backdrop-blur rounded-lg shadow-lg border border-white/20 z-50">
+            <div className="absolute top-full left-0 mt-2 w-72 sm:w-80 bg-black/95 backdrop-blur rounded-lg shadow-lg border border-brand-accent/20 z-50">
               <div className="py-2">
                 {nav.map((item) => (
                   <a
                     key={item.href}
                     href={item.href}
-                    className="block px-4 py-2 text-slate-700 hover:bg-[color:var(--brand-primary)]/10 hover:text-[color:var(--brand-primary)] transition-colors"
+                    className="block px-4 py-3 text-white hover:bg-brand-accent/20 hover:text-brand-accent transition-colors text-sm font-medium"
                     onClick={() => setDropdownOpen(false)}
                   >
                     {item.label}
@@ -58,22 +49,17 @@ export default function Header() {
           )}
         </div>
         
-        {/* Logo y nombre centrados */}
-        <Link href="#inicio" className="flex items-center gap-3">
-          <Image
-            src="/ChatGPT Image Oct 5, 2025, 03_05_30 PM.png"
-            alt="Logo Estudio Jurídico Mazzeo"
-            width={120}
-            height={120}
-            priority
-            className="h-30 w-30 rounded-full object-contain"
-          />
-          <span className={`font-semibold tracking-tight text-white text-sm md:text-base`}>Estudio Jurídico Mazzeo</span>
+        {/* Iniciales centradas - Responsive */}
+        <Link href="#inicio" className="flex items-center">
+          <span className="text-2xl sm:text-3xl font-bold text-brand-accent tracking-wider">GM</span>
         </Link>
         
-        {/* Botón de contacto */}
+        {/* Botón de contacto - Responsive */}
         <div className="flex items-center gap-2">
-          <a href="#contacto" className="inline-flex items-center rounded-xl bg-[color:var(--brand-primary)] text-white px-4 py-2 text-sm hover:bg-[color:var(--brand-secondary)] shadow-lg transition">Contacto</a>
+          <a href="#contacto" className="inline-flex items-center rounded-xl bg-brand-accent text-black px-3 py-2 text-xs sm:px-4 sm:py-2 sm:text-sm hover:bg-brand-accent-light shadow-lg transition font-medium">
+            <span className="hidden sm:inline">Contacto</span>
+            <span className="sm:hidden">Contacto</span>
+          </a>
         </div>
       </div>
     </header>

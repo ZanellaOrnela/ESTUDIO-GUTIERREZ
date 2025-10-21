@@ -4,58 +4,97 @@ import Watermark from './Watermark'
 
 export default function Servicios() {
   return (
-    <section id="servicios" className="relative py-16 md:py-24 bg-brand.white">
+    <section id="servicios" className="relative py-16 md:py-24 bg-brand-accent">
       <Watermark />
       <div className="container">
-        <h2 className="text-2xl md:text-3xl font-semibold text-[color:var(--brand-primary)] tracking-tight">Servicios legales</h2>
-        <p className="mt-2 text-slate-600">Asistencia integral en Derecho laboral, civil y comercial.</p>
+        {/* Header centrado */}
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-black tracking-tight mb-4">ÁREAS DE PRÁCTICA</h2>
+          <p className="text-lg text-black/80 max-w-3xl mx-auto">Soluciones Legales Especializadas para Proteger lo que Más le Importa.</p>
+        </div>
 
-        <div className="mt-8 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div className="reveal visible rounded-xl bg-brand.white p-6 shadow-lg border border-[color:var(--brand-gray-light)]/70 card-elevate">
-            <div className="flex items-center gap-2 text-slate-900">
-              <BriefcaseBusiness className="h-5 w-5" />
-              <h3 className="font-semibold">Derecho Laboral</h3>
+        {/* Grid de servicios */}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <div className="reveal visible bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-black/10 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
+            <div className="flex items-center gap-4 mb-6">
+              <div className="w-12 h-12 bg-black/10 rounded-full flex items-center justify-center">
+                <BriefcaseBusiness className="h-6 w-6 text-black" />
+              </div>
+              <h3 className="text-xl font-bold text-black">Derecho Penal</h3>
             </div>
-            <p className="mt-3 text-slate-600 leading-relaxed">
-              Despido, indemnizaciones, acuerdos y representación ante organismos administrativos y judiciales. Conflictos individuales y colectivos.
-            </p>
-            <p className="mt-2 text-slate-600 leading-relaxed">
-              Defendemos derechos de trabajadores y asesoramos a empresas, con foco en soluciones ágiles y resultados medibles.
-            </p>
-          </div>
-
-          <div className="reveal visible rounded-xl bg-brand.white p-6 shadow-lg border border-[color:var(--brand-gray-light)]/70 card-elevate">
-            <div className="flex items-center gap-2 text-slate-900">
-              <Scale className="h-5 w-5" />
-              <h3 className="font-semibold">Derecho Civil</h3>
-            </div>
-            <p className="mt-3 text-slate-600 leading-relaxed">
-              Contratos, sucesiones, daños y perjuicios, amparos, defensa al consumidor y todo tipo de trámites civiles. Redacción y revisión de contratos, mediaciones, litigios y estrategias preventivas para minimizar riesgos.
+            <p className="text-gray-700 leading-relaxed">
+              Defendemos sus derechos y su libertad con estrategias procesales rigurosas. Le asistimos en cada etapa del proceso penal, garantizando una representación justa y comprometida para proteger su integridad.
             </p>
           </div>
 
-          <div className="reveal visible rounded-xl bg-brand.white p-6 shadow-lg border border-[color:var(--brand-gray-light)]/70 card-elevate">
-            <div className="flex items-center gap-2 text-slate-900">
-              <Heart className="h-5 w-5" />
-              <h3 className="font-semibold">Derecho de Familia</h3>
+          <div className="reveal visible bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-black/10 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
+            <div className="flex items-center gap-4 mb-6">
+              <div className="w-12 h-12 bg-black/10 rounded-full flex items-center justify-center">
+                <Scale className="h-6 w-6 text-black" />
+              </div>
+              <h3 className="text-xl font-bold text-black">Violencia Familiar</h3>
             </div>
-            <p className="mt-3 text-slate-600 leading-relaxed">
-              Divorcios, alimentos, régimen de visitas, tenencia de hijos, violencia familiar y mediación familiar. Asesoramiento integral en conflictos familiares con enfoque en el bienestar de los menores.
+            <p className="text-gray-700 leading-relaxed">
+              Actuamos con la urgencia y sensibilidad que estos casos requieren. Gestionamos medidas de protección, exclusión del hogar y todo lo necesario para resguardar su seguridad y la de su familia de forma inmediata.
             </p>
           </div>
 
-          <div className="reveal visible rounded-xl bg-brand.white p-6 shadow-lg border border-[color:var(--brand-gray-light)]/70 card-elevate">
-            <div className="flex items-center gap-2 text-slate-900">
-              <FileText className="h-5 w-5" />
-              <h3 className="font-semibold">Derecho Comercial</h3>
+          <div className="reveal visible bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-black/10 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
+            <div className="flex items-center gap-4 mb-6">
+              <div className="w-12 h-12 bg-black/10 rounded-full flex items-center justify-center">
+                <Heart className="h-6 w-6 text-black" />
+              </div>
+              <h3 className="text-xl font-bold text-black">Derecho Sucesorio</h3>
             </div>
-            <p className="mt-3 text-slate-600 leading-relaxed">
-              Constitución de sociedades, contratos comerciales, cobranzas y recupero de créditos, concursos y quiebras. Acompañamos a profesionales y pymes en decisiones clave y en controversias comerciales.
+            <p className="text-gray-700 leading-relaxed">
+              Protegemos el patrimonio y la voluntad de sus seres queridos. Le guiamos en procesos de declaratoria de herederos, testamentos y adjudicación de bienes, buscando siempre evitar conflictos y agilizar los trámites.
+            </p>
+          </div>
+
+          <div className="reveal visible bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-black/10 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
+            <div className="flex items-center gap-4 mb-6">
+              <div className="w-12 h-12 bg-black/10 rounded-full flex items-center justify-center">
+                <FileText className="h-6 w-6 text-black" />
+              </div>
+              <h3 className="text-xl font-bold text-black">Derecho de Familia</h3>
+            </div>
+            <p className="text-gray-700 leading-relaxed">
+              Abordamos divorcios, régimen de comunicación, cuotas alimentarias y responsabilidad parental con un enfoque conciliador pero firme, priorizando siempre el bienestar de los menores y la equidad entre las partes.
+            </p>
+          </div>
+          
+          <div className="reveal visible bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-black/10 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
+            <div className="flex items-center gap-4 mb-6">
+              <div className="w-12 h-12 bg-black/10 rounded-full flex items-center justify-center">
+                <BriefcaseBusiness className="h-6 w-6 text-black" />
+              </div>
+              <h3 className="text-xl font-bold text-black">Derecho Laboral</h3>
+            </div>
+            <p className="text-gray-700 leading-relaxed">
+              Defendemos los derechos del trabajador. Desde despidos injustificados hasta reclamos por condiciones laborales, trabajamos para que reciba la indemnización y el trato justo que le corresponde por ley.
+            </p>
+          </div>
+          
+          <div className="reveal visible bg-white rounded-2xl p-6 sm:p-8 shadow-xl border border-black/10 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1">
+            <div className="flex items-center gap-4 mb-6">
+              <div className="w-12 h-12 bg-black/10 rounded-full flex items-center justify-center">
+                <Scale className="h-6 w-6 text-black" />
+              </div>
+              <h3 className="text-xl font-bold text-black">Amparos</h3>
+            </div>
+            <p className="text-gray-700 leading-relaxed">
+              Somos su herramienta más eficaz contra los actos arbitrarios de la autoridad o de particulares que vulneren sus derechos constitucionales. Actuamos con celeridad para restablecer sus garantías fundamentales.
             </p>
           </div>
         </div>
-
-        {/* Removed info box per request */}
+        
+        {/* Botón de acción */}
+        <div className="mt-12 text-center">
+          <a href="#contacto" className="group inline-flex items-center gap-3 rounded-2xl bg-black text-white px-8 py-4 hover:bg-gray-800 shadow-xl transition-all duration-300 transform hover:scale-105">
+            <span className="font-semibold">Ver todos los servicios</span>
+            <div className="w-2 h-2 bg-white rounded-full group-hover:translate-x-1 transition-transform"></div>
+          </a>
+        </div>
       </div>
     </section>
   )

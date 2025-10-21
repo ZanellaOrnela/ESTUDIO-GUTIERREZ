@@ -10,9 +10,12 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          primary: '#4C1C1A', // Borgoña oscuro (cera)
-          secondary: '#6B2B27', // Borgoña medio (volumen)
-          light: '#8B3B36', // Borgoña claro (detalle/reflejo)
+          primary: '#000000', // Negro principal
+          secondary: '#1A1A1A', // Negro secundario
+          light: '#2A2A2A', // Negro claro
+          accent: '#D4AF37', // Dorado principal
+          accentLight: '#F4E4BC', // Dorado claro
+          accentDark: '#B8860B', // Dorado oscuro
           grayLight: '#D8D8D8', // Gris cálido claro
           white: '#FFFFFF',
         },

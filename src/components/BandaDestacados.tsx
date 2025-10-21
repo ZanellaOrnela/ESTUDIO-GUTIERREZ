@@ -13,16 +13,16 @@ export default function BandaDestacados() {
         className="absolute inset-0 -z-10 bg-center bg-cover bg-no-repeat grayscale"
         style={{ backgroundImage: "url('/sombra-de-la-justicia-balanzas-de-equilibrio.jpg')" }}
       />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/60 via-[color:var(--brand-primary)]/55 to-black/40" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/60 via-brand-accent/20 to-black/40" />
       <div className="container">
-        <h2 className="text-2xl md:text-3xl font-semibold text-white tracking-tight">Destacados</h2>
+        <h2 className="text-2xl md:text-3xl font-semibold text-brand-accent tracking-tight">Destacados</h2>
         <div className="mt-6 grid md:grid-cols-3 gap-4">
         {items.map((it, i) => (
-          <div key={i} className="rounded-xl bg-white/90 border border-[color:var(--brand-gray-light)]/70 shadow-lg p-5 flex items-start gap-3 backdrop-blur-sm">
-            <it.icon className="h-5 w-5 text-[color:var(--brand-secondary)] mt-0.5" />
+          <div key={i} className="rounded-xl bg-black/90 border border-brand-accent/30 shadow-lg p-5 flex items-start gap-3 backdrop-blur-sm">
+            <it.icon className="h-5 w-5 text-brand-accent mt-0.5" />
             <div>
-              <p className="font-semibold text-[color:var(--brand-primary)]">{it.title}</p>
-              <p className="text-sm text-slate-700">{it.desc}</p>
+              <p className="font-semibold text-brand-accent">{it.title}</p>
+              <p className="text-sm text-white/90">{it.desc}</p>
             </div>
           </div>
         ))}

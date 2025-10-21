@@ -1,7 +1,6 @@
 import Header from '@/components/Header'
 import Hero from '@/components/Hero'
 import Servicios from '@/components/Servicios'
-import ComoTrabajamos from '@/components/ComoTrabajamos'
 import PorQueElegirnos from '@/components/PorQueElegirnos'
 import FAQ from '@/components/FAQ'
 import Contacto from '@/components/Contacto'
@@ -11,6 +10,7 @@ import RevealProvider from '@/components/RevealProvider'
 import BandaDestacados from '@/components/BandaDestacados'
 import BandaCTA from '@/components/BandaCTA'
 import QuienesSomos from '@/components/QuienesSomos'
+import Testimonios from '@/components/Testimonios'
 
 export default function Page() {
   return (
@@ -21,8 +21,8 @@ export default function Page() {
         <QuienesSomos />
         <Servicios />
         <BandaDestacados />
-        <ComoTrabajamos />
         <PorQueElegirnos />
+        <Testimonios />
         <BandaCTA />
         <FAQ />
         <Contacto />

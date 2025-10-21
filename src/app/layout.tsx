@@ -49,7 +49,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="es">
-      <body className={`${lato.className} text-slate-800 antialiased bg-white`}>
+      <body className={`${lato.className} text-white antialiased bg-black`}>
         <div className="[&_*:where(h1,h2,h3,h4,h5,h6)]:font-heading">
           <Script id="schema-localbusiness" type="application/ld+json"
             dangerouslySetInnerHTML={{

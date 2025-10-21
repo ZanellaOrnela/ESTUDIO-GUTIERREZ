@@ -23,25 +23,36 @@ const faqs = [
 export default function FAQ() {
   const [open, setOpen] = useState<number | null>(0)
   return (
-    <section id="faq" className="py-16 md:py-24 bg-[color:var(--brand-secondary)] text-white">
+    <section id="faq" className="py-16 md:py-24 bg-gray-100 text-black">
       <div className="container">
-        <h2 className="text-2xl md:text-3xl font-semibold text-white tracking-tight">Preguntas frecuentes</h2>
-        <p className="mt-2 text-white/85">Consultas habituales sobre alcance, honorarios y documentación necesaria.</p>
-        <div className="mt-6 divide-y divide-white/20 border border-white/25 rounded-xl shadow-lg bg-white/0 reveal visible">
-          {faqs.map((f, i) => (
-            <details key={i} className="group" open={open === i} onClick={(e) => {
-              e.preventDefault()
-              setOpen(open === i ? null : i)
-            }}>
-              <summary className="cursor-pointer select-none list-none p-4 flex items-center justify-between">
-                <span className="font-medium text-white">{f.q}</span>
-                <span className="ml-4 text-white/70 group-open:rotate-180 transition">⌄</span>
-              </summary>
-              <div className="px-4 pb-4 text-white/90 leading-relaxed">
-                {f.a}
+        {/* Header centrado */}
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-brand-accent tracking-tight mb-4">Preguntas frecuentes</h2>
+          <p className="text-lg text-gray-700 max-w-2xl mx-auto">Consultas habituales sobre alcance, honorarios y documentación necesaria.</p>
+        </div>
+
+        {/* FAQ Accordion */}
+        <div className="max-w-4xl mx-auto">
+          <div className="bg-white rounded-2xl shadow-xl border border-brand-accent/20 overflow-hidden">
+            {faqs.map((faq, i) => (
+              <div key={i} className={`border-b border-gray-200 last:border-b-0 ${open === i ? 'bg-brand-accent/5' : ''}`}>
+                <button
+                  className="w-full p-4 sm:p-6 text-left flex items-center justify-between hover:bg-gray-50 transition-colors"
+                  onClick={() => setOpen(open === i ? null : i)}
+                >
+                  <span className="font-semibold text-gray-900 text-base sm:text-lg pr-4">{faq.q}</span>
+                  <div className={`w-8 h-8 rounded-full bg-brand-accent/20 flex items-center justify-center transition-transform ${open === i ? 'rotate-180' : ''}`}>
+                    <span className="text-brand-accent font-bold">⌄</span>
+                  </div>
+                </button>
+                {open === i && (
+                  <div className="px-4 sm:px-6 pb-4 sm:pb-6">
+                    <p className="text-gray-700 leading-relaxed text-sm sm:text-base">{faq.a}</p>
+                  </div>
+                )}
               </div>
-            </details>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
     </section>

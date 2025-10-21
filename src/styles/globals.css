@@ -38,6 +38,9 @@ html { scroll-behavior: smooth; }
   --brand-primary: theme(colors.brand.primary);
   --brand-secondary: theme(colors.brand.secondary);
   --brand-light: theme(colors.brand.light);
+  --brand-accent: theme(colors.brand.accent);
+  --brand-accent-light: theme(colors.brand.accentLight);
+  --brand-accent-dark: theme(colors.brand.accentDark);
   --brand-gray-light: theme(colors.brand.grayLight);
 }
 
